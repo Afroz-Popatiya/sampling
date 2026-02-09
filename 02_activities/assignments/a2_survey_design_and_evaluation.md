@@ -8,9 +8,69 @@ The goal of this assignment is to practice developing and evaluating sampling ma
 
 Select one of the scenarios below and design a survey to meet the need(s) outlined in the prompt.
 
-1.	In two to three sentences, describe the purpose of your survey
-2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy.
+1.	In two to three sentences, describe the purpose of your survey - 
+
+The purpose of this survey is to identify the primary reasons behind high turnover among entry- and lower-level employees at a large tech company and to gather employee perceptions of job satisfaction, workplace conditions, and potential improvements. The findings will help guide Human Resources actions to improve retention and employee experience.
+
+
+2.	Describe your target population, sampling frame, sampling units, and overall sampling strategy. 
+
+The target population is all current and recently departed (within the last 12 months) entry- and lower-level employees at the company. The sampling frame will consist of the company’s official HR employment records listing these employees. The sampling units are individual employees selected from that frame. The observational units are the responses each selected employee provides in the survey. A stratified random sample will be used, stratifying by department and employment status (current versus former) to ensure representation across groups.
+
+
+
 3.	Write a 5-10 question survey to address your chosen scenario below.
+
+1. What is your current employment status at the company?
+   a. Still employed — Entry level
+   b. Still employed — Lower level
+   c. Recently left the company — Entry level
+   d. Recently left the company — Lower level
+
+2. On a scale from 1 (very dissatisfied) to 5 (very satisfied), how satisfied are you with your overall job experience here?
+
+3. Which of the following influenced your decision to stay or leave? (Select all that apply)
+   a. Compensation and benefits
+   b. Workload and hours
+   c. Career growth opportunities
+   d. Management support
+   e. Work-life balance
+   f. Company culture
+   g. Other (please specify)
+
+4. How well did your job expectations match the actual work you performed?
+   a. Very well
+   b Somewhat well
+   c. Neutral
+   d Somewhat poorly
+   e. Very poorly
+
+5. Do you feel management listens to and appropriately acts on employee concerns?
+   a. Always
+   b. Often
+   c. Sometimes
+   d. Rarely
+   e. Never
+
+6. How likely are you to recommend this company to a friend as a good place to work?
+   a. Very likely
+   b. Likely
+   c. Neutral
+   d. Unlikely
+   e. Very unlikely
+
+7. What changes or improvements would most encourage you to stay longer? (Open-ended)
+
+8. Which benefits or policies would most improve employee satisfaction? (Select up to 3)
+   a. Higher pay
+   b. Flexible work hours
+   c. Clear advancement opportunities
+   d. Additional training and development
+   e. Improved recognition programs
+   f. Enhanced workplace culture
+   g. Other (please specify)
+
+
 
 ##### Scenarios
 1.	You work in the Human Resources Department at a large tech company. Over the past few months, the company has been experiencing a high turnover rate across many of its departments, specifically within the entry- and lower-level positions. The company wishes to understand why this turnover is happening, and what changes need to occur to improve employee satisfaction.
@@ -21,28 +81,33 @@ Select one of the scenarios below and design a survey to meet the need(s) outlin
 
 For the **Canadian General Social Survey on Giving, Volunteering, and Participating, 2018 (cycle 33)**, conducted by Statistics Canada find any and all available documentation for the data gathered and identify and describe the survey features indicated below.
 
-1. Sample type
-2. Sample size
-3. Target population
-4. Sampling frame
-5. Survey mode(s) 
-6. Timeline
-7. Response rate
-8. Weights
-9. Data processing
-10. Cleaning, imputation, etc
-11. Sources of error
-12. Limitations, known biases, etc
-13. Link to documentation and any additional sources used
+1. Sample type - A cross-sectional probability sample designed to represent the Canadian population aged 15 and over living in private households. 
+2. Sample size - The survey collected responses from the approximately 16419 respondents in 2018
+3. Target population - Persons aged 15 years and over living in private households in the provinces of Canada. The territories and full-time residents of institutions were excluded 
+4. Sampling frame - Statistics Canada’s Common Telephone Frame, which combines landline and cellular telephone numbers linked to addresses, integrated with dwelling frames 
+5. Survey mode(s) - Telephone interviews and online questionnaires were used for data collection.
+6. Timeline - Cycle 33 was conducted in 2018 as part of the General Social Survey program. The documentation and public use microdata guide were released in January 2021
+7. Response rate - Official response rate figures for GSS Cycle 33 are not provided in the standard documentation tables, though historical overviews suggest around 41.9 % for this cycle based on comparable response rate data for the 2018 GSS GVP topic
+8. Weights - Person-level survey weights were provided to produce estimates representative of the Canadian population. Bootstrap weights were also made available for variance estimation
+9. Data processing - After collection, data were processed by assigning weights, adjusting for non-response, and aligning to demographic benchmarks. Administrative data linkages (e.g., tax data for incomes) were used where applicable 
+10. Cleaning, imputation, etc - Non-response adjustments and imputation were performed for missing demographic and income items, following standard Statistics Canada procedures to maintain data quality
+11. Sources of error - Potential sources include coverage error (households without telephone access), non-response error, and measurement error from respondent recall or misunderstanding 
+12. Limitations, known biases, etc - Mode effects (telephone vs. online) and undercoverage of certain populations (e.g., those without phones or internet) may bias results. Method changes over time can also complicate trend comparisons 
+13. Link to documentation and any additional sources used - 
+General Survey overview: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234
+
+Microdata user guide: https://www150.statcan.gc.ca/n1/en/catalogue/45250011 
+
+Response and sample details reported in analytical publications: https://publications.gc.ca/collections/collection_2021/statcan/75-006-x/75-006-2021-2-eng.pdf 
 
 
 # Your Changes
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: 1 
 
-Describe the purpose of your survey:
+Describe the purpose of your survey: 
 ```
 write your answer here...
 ```
